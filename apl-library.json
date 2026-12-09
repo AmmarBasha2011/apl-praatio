@@ -1,20 +1,20 @@
 {
-  "name": "praatio",
-  "package": "praatio",
-  "version": "1.0.0",
-  "title": "مكتبة praatio — مكتبة praatio للغة APL للغة APL",
-  "description": "مكتبة praatio للغة APL. كلمات عربية للغة APL تلف حزمة praatio.",
-  "entry": "praatio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "praatio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "praatio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-praatio"
+ "name": "praatio",
+ "package": "praatio",
+ "version": "1.0.0",
+ "title": "مكتبة praatio للغة APL",
+ "description": "مكتبة praatio للغة APL. كلمات عربية للغة APL تلف حزمة praatio.",
+ "entry": "praatio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "praatio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "praatio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-praatio"
 }
