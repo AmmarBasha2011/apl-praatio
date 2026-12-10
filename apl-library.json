@@ -3,7 +3,7 @@
  "package": "praatio",
  "version": "1.0.0",
  "title": "مكتبة praatio للغة APL",
- "description": "مكتبة praatio للغة APL. كلمات عربية للغة APL تلف حزمة praatio.",
+ "description": "معالجة ملفات Praat الصوتية بأسماء عربية: الطبقات الزمنية والمقاطع.",
  "entry": "praatio_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
